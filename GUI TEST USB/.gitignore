@@ -1,0 +1,15 @@
+# Environnement virtuel Python
+GUI/venv/
+__pycache__/
+*.pyc
+
+# Dossiers de build et fichiers de compilation
+TDM_DAISY/build/
+TeensyPass/.pio/
+*.o
+*.elf
+*.bin
+*.hex
+
+# Fichiers audio lourds
+*.wav
