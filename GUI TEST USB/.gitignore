@@ -12,4 +12,4 @@ TeensyPass/.pio/
 *.hex
 
 # Fichiers audio lourds
-*.wav
+# Gérés par Git LFS désormais
