@@ -1,0 +1,190 @@
+{
+    "presets": [
+        {
+            "name": "U2 Delay (The Edge)",
+            "chainage": [
+                1,
+                0,
+                0
+            ],
+            "effects": {
+                "Delay": {
+                    "bypass": false,
+                    "params": [
+                        0,
+                        70,
+                        64,
+                        40,
+                        45,
+                        64,
+                        60
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Jack White Fuzz",
+            "chainage": [
+                3,
+                2,
+                0
+            ],
+            "effects": {
+                "Octaver": {
+                    "bypass": false,
+                    "params": [
+                        50,
+                        64,
+                        64,
+                        64,
+                        64,
+                        64
+                    ]
+                },
+                "Distortion": {
+                    "bypass": false,
+                    "params": [
+                        64,
+                        100,
+                        100,
+                        40,
+                        64,
+                        127,
+                        50
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Surf Rock Tremolo",
+            "chainage": [
+                4,
+                1,
+                0
+            ],
+            "effects": {
+                "Tremolo": {
+                    "bypass": false,
+                    "params": [
+                        80,
+                        80,
+                        70,
+                        40,
+                        64,
+                        64
+                    ]
+                },
+                "Delay": {
+                    "bypass": false,
+                    "params": [
+                        0,
+                        20,
+                        64,
+                        64,
+                        20,
+                        64,
+                        40
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Gilmour Lead",
+            "chainage": [
+                2,
+                1,
+                0
+            ],
+            "effects": {
+                "Distortion": {
+                    "bypass": false,
+                    "params": [
+                        64,
+                        60,
+                        40,
+                        70,
+                        64,
+                        127,
+                        60
+                    ]
+                },
+                "Delay": {
+                    "bypass": false,
+                    "params": [
+                        0,
+                        80,
+                        64,
+                        64,
+                        35,
+                        64,
+                        40
+                    ]
+                }
+            }
+        },
+        {
+            "name": "testYannickVid\u00e9oMI",
+            "chainage": [
+                0,
+                3,
+                0
+            ],
+            "effects": {
+                "Octaver": {
+                    "bypass": false,
+                    "params": [
+                        64,
+                        63,
+                        64,
+                        64,
+                        64,
+                        96
+                    ]
+                }
+            }
+        },
+        {
+            "name": "TestYannickLa",
+            "chainage": [
+                3,
+                0,
+                0
+            ],
+            "effects": {
+                "Octaver": {
+                    "bypass": false,
+                    "params": [
+                        67,
+                        63,
+                        64,
+                        64,
+                        64,
+                        64
+                    ]
+                }
+            }
+        },
+        {
+            "name": "TestYannickVideoR\u00e9",
+            "chainage": [
+                1,
+                0,
+                0
+            ],
+            "effects": {
+                "Delay": {
+                    "bypass": false,
+                    "params": [
+                        0,
+                        29,
+                        64,
+                        64,
+                        64,
+                        94,
+                        41
+                    ]
+                }
+            }
+        }
+    ]
+}
